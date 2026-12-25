@@ -1,8 +1,8 @@
 {
   "branch": "main",
   "depends_recipe": "",
-  "description_control": "this is dlna server using minidlna",
-  "description_recipe": "this is dlna server using minidlna",
+  "description_control": "Shares the media of the box in the network with MiniDLNA",
+  "description_recipe": "Shares the media of the box in the network with MiniDLNA",
   "history_source_dir": "DLNAServer",
   "internal_package_name": "enigma2-plugin-extensions-dlnaserver",
   "module_dir_name": "DLNAServer",
