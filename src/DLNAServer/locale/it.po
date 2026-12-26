@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TransCodingSetup\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-08 10:12+0200\n"
+"POT-Creation-Date: 2026-12-26 00:29+0100\n"
 "PO-Revision-Date: 2022-11-04 07:59+0100\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <>\n"
@@ -16,74 +16,235 @@ msgstr ""
 "X-Generator: Lokalize 22.08.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../plugin.py:274
-msgid "    - Log Directory"
-msgstr "    - Directory Log"
+msgid "Address"
+msgstr ""
 
-#: ../plugin.py:273
-msgid "    - Log Level"
-msgstr "    - Livello Log"
+msgid "All"
+msgstr ""
 
-#: ../plugin.py:62
-msgid "Cancel"
-msgstr "Annulla"
+msgid "All movies, music and pictures in this folder are shared. Press OK to select it."
+msgstr ""
 
-#: ../plugin.py:275
-msgid "Enable Autostart for DLNA Server"
-msgstr "Abilita avvio automatico Server DLNA"
+msgid "Authors"
+msgstr ""
 
-#: ../plugin.py:272
-msgid "Enable Logging"
-msgstr "Logging abilitato"
+msgid "Categories"
+msgstr ""
 
-#: ../plugin.py:138
-msgid "Exit"
-msgstr "Esci"
+msgid "Close"
+msgstr ""
 
-#: ../plugin.py:270
-msgid "Music Directory"
-msgstr "Directory Musica"
+msgid "Contributors"
+msgstr ""
 
-#: ../plugin.py:61
-msgid "OK"
-msgstr "OK"
+msgid "DLNA Server"
+msgstr ""
 
-#: ../plugin.py:271
-msgid "Picture Directory"
-msgstr "Directory Immagini"
+msgid "DLNA Server Info"
+msgstr ""
 
-#: ../plugin.py:141
-msgid "Reset"
-msgstr "Reset"
+msgid "DLNA Server Settings"
+msgstr ""
 
-#: ../plugin.py:140
-msgid "Save"
-msgstr "Salva"
+msgid "Database"
+msgstr ""
 
-#: ../plugin.py:268
-msgid "Server Name"
-msgstr "Nome Server"
+msgid "Default"
+msgstr ""
 
-#: ../plugin.py:139
+msgid "Files"
+msgstr ""
+
+msgid "Find new files automatically"
+msgstr ""
+
+msgid "First view"
+msgstr ""
+
+msgid "Folder"
+msgstr ""
+
+msgid "Folder of the database"
+msgstr ""
+
+msgid "Folder of the log file"
+msgstr ""
+
+msgid "Folder of the movies"
+msgstr ""
+
+msgid "Folder of the music"
+msgstr ""
+
+msgid "Folder of the pictures"
+msgstr ""
+
+msgid "Folders"
+msgstr ""
+
+msgid "How much MiniDLNA writes into its log file."
+msgstr ""
+
+msgid "INFO"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Log level"
+msgstr ""
+
+msgid "MiniDLNA is not installed."
+msgstr ""
+
+msgid "Movies"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Network interface"
+msgstr ""
+
+msgid "New and deleted files are noticed at once. This does not work with network drives, use Rescan for them."
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "One folder for everything"
+msgstr ""
+
+msgid "One folder for everything or separate ones for movies, music and pictures. More folders in minidlna.conf are kept."
+msgstr ""
+
+msgid "Pictures"
+msgstr ""
+
+msgid "Place for the list of the files and the covers. The default is in the memory or flash of the box; with many files a hard disk is better. Press OK to select the folder."
+msgstr ""
+
+msgid "Please wait, the server is just being started or stopped."
+msgstr ""
+
+msgid "Please wait..."
+msgstr ""
+
+msgid "Press OK to select the folder."
+msgstr ""
+
+msgid "Press OK to select the folder. Leave it empty to share no movies."
+msgstr ""
+
+msgid "Press OK to select the folder. Leave it empty to share no music."
+msgstr ""
+
+msgid "Press OK to select the folder. Leave it empty to share no pictures."
+msgstr ""
+
+msgid "Rescan"
+msgstr ""
+
+msgid "Search all files again"
+msgstr ""
+
+msgid "Search all files again? The server is started again for it. With many files this takes some time."
+msgstr ""
+
+msgid "Select at least one folder."
+msgstr ""
+
+msgid "Select the folder"
+msgstr ""
+
+msgid "Separate folders"
+msgstr ""
+
+msgid "Server name"
+msgstr ""
+
+msgid "Share movies, music and pictures in the network"
+msgstr ""
+
+msgid "Shared folders"
+msgstr ""
+
+msgid "Source code"
+msgstr ""
+
 msgid "Start"
 msgstr "Avvia"
 
-#: ../plugin.py:269
-msgid "Video Directory"
-msgstr "Directory Video"
+msgid "Start or stop the server"
+msgstr ""
 
-#: ../plugin.py:265
-msgid "debug"
-msgstr "debug"
+msgid "Start the server when the box starts. The network settings of the image change the same option."
+msgstr ""
 
-#: ../plugin.py:265
-msgid "error"
-msgstr "errore"
+msgid "Start with the box"
+msgstr ""
 
-#: ../plugin.py:265
-msgid "off"
-msgstr "off"
+msgid "Status"
+msgstr ""
 
-#: ../plugin.py:265
-msgid "warn"
-msgstr "avviso"
+msgid "Status and information"
+msgstr ""
+
+msgid "Stop"
+msgstr ""
+
+msgid "The name that is shown on the TV and on other devices."
+msgstr ""
+
+msgid "The path of the database can only have letters, digits and - _ . +"
+msgstr ""
+
+msgid "The server does not start."
+msgstr ""
+
+msgid "The server is running and searches for files."
+msgstr ""
+
+msgid "The server is running."
+msgstr ""
+
+msgid "The server is stopped."
+msgstr ""
+
+msgid "The server needs a name."
+msgstr ""
+
+#, python-format
+msgid "This folder does not exist: %s"
+msgstr ""
+
+#, python-format
+msgid "This folder is write-protected: %s"
+msgstr ""
+
+msgid "Translators"
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "What other devices show first: the folders as they are on the box or the categories of MiniDLNA."
+msgstr ""
+
+msgid "Where the server can be reached. A box with WLAN usually needs wlan0."
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+#, python-format
+msgid "and %d more"
+msgid_plural "and %d more"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "free"
+msgstr ""
+
+msgid "not found"
+msgstr ""

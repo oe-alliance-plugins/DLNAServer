@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-08 10:12+0200\n"
+"POT-Creation-Date: 2026-12-26 00:29+0100\n"
 "PO-Revision-Date: 2018-10-14 13:49+0200\n"
 "Last-Translator: Manfred Aabye <openmanniland@gmx.de>\n"
 "Language-Team: \n"
@@ -16,76 +16,237 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 2.2\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../plugin.py:274
-msgid "    - Log Directory"
-msgstr "    - Log-Verzeichnis"
+msgid "Address"
+msgstr "Adresse"
 
-#: ../plugin.py:273
-msgid "    - Log Level"
-msgstr "    - Log Level"
+msgid "All"
+msgstr "Alle"
 
-#: ../plugin.py:62
-msgid "Cancel"
-msgstr "Abbrechen"
+msgid "All movies, music and pictures in this folder are shared. Press OK to select it."
+msgstr "Alle Filme, Musik und Bilder in diesem Ordner werden freigegeben. OK drücken, um ihn auszuwählen."
 
-#: ../plugin.py:275
-msgid "Enable Autostart for DLNA Server"
-msgstr "Auto Start für DLNA Server aktivieren"
+msgid "Authors"
+msgstr "Autoren"
 
-#: ../plugin.py:272
-msgid "Enable Logging"
-msgstr "Logging aktivieren"
+msgid "Categories"
+msgstr "Kategorien"
 
-#: ../plugin.py:138
-msgid "Exit"
-msgstr "Beenden"
+msgid "Close"
+msgstr "Schließen"
 
-#: ../plugin.py:270
-msgid "Music Directory"
-msgstr "Musik Verzeichnis"
+msgid "Contributors"
+msgstr "Mitwirkende"
 
-#: ../plugin.py:61
-msgid "OK"
-msgstr "OK"
+msgid "DLNA Server"
+msgstr "DLNA-Server"
 
-#: ../plugin.py:271
-msgid "Picture Directory"
-msgstr "Bilder Verzeichnis"
+msgid "DLNA Server Info"
+msgstr "DLNA-Server Info"
 
-#: ../plugin.py:141
-msgid "Reset"
-msgstr "Zurücksetzen"
+msgid "DLNA Server Settings"
+msgstr "DLNA-Server Einstellungen"
 
-#: ../plugin.py:140
-msgid "Save"
-msgstr "Speichern"
+msgid "Database"
+msgstr "Datenbank"
 
-#: ../plugin.py:268
-msgid "Server Name"
-msgstr "Server Name"
+msgid "Default"
+msgstr "Standard"
 
-#: ../plugin.py:139
+msgid "Files"
+msgstr "Dateien"
+
+msgid "Find new files automatically"
+msgstr "Neue Dateien automatisch finden"
+
+msgid "First view"
+msgstr "Erste Ansicht"
+
+msgid "Folder"
+msgstr "Ordner"
+
+msgid "Folder of the database"
+msgstr "Ordner der Datenbank"
+
+msgid "Folder of the log file"
+msgstr "Ordner der Logdatei"
+
+msgid "Folder of the movies"
+msgstr "Ordner der Filme"
+
+msgid "Folder of the music"
+msgstr "Ordner der Musik"
+
+msgid "Folder of the pictures"
+msgstr "Ordner der Bilder"
+
+msgid "Folders"
+msgstr "Ordner"
+
+msgid "How much MiniDLNA writes into its log file."
+msgstr "Wie viel MiniDLNA in seine Logdatei schreibt."
+
+msgid "INFO"
+msgstr "INFO"
+
+msgid "License"
+msgstr "Lizenz"
+
+msgid "Log level"
+msgstr "Log-Stufe"
+
+msgid "MiniDLNA is not installed."
+msgstr "MiniDLNA ist nicht installiert."
+
+msgid "Movies"
+msgstr "Filme"
+
+msgid "Music"
+msgstr "Musik"
+
+msgid "Network interface"
+msgstr "Netzwerkschnittstelle"
+
+msgid "New and deleted files are noticed at once. This does not work with network drives, use Rescan for them."
+msgstr "Neue und gelöschte Dateien werden sofort bemerkt. Bei Netzlaufwerken geht das nicht, dafür \"Neu einlesen\" verwenden."
+
+msgid "No"
+msgstr "Nein"
+
+msgid "One folder for everything"
+msgstr "Ein Ordner für alles"
+
+msgid "One folder for everything or separate ones for movies, music and pictures. More folders in minidlna.conf are kept."
+msgstr "Ein Ordner für alles oder getrennte für Filme, Musik und Bilder. Weitere Ordner in der minidlna.conf bleiben erhalten."
+
+msgid "Pictures"
+msgstr "Bilder"
+
+msgid "Place for the list of the files and the covers. The default is in the memory or flash of the box; with many files a hard disk is better. Press OK to select the folder."
+msgstr "Platz für die Liste der Dateien und die Cover. Der Standard liegt im Arbeitsspeicher oder Flash der Box; bei vielen Dateien ist eine Festplatte besser. OK drücken, um den Ordner auszuwählen."
+
+msgid "Please wait, the server is just being started or stopped."
+msgstr "Bitte warten, der Server wird gerade gestartet oder gestoppt."
+
+msgid "Please wait..."
+msgstr "Bitte warten..."
+
+msgid "Press OK to select the folder."
+msgstr "OK drücken, um den Ordner auszuwählen."
+
+msgid "Press OK to select the folder. Leave it empty to share no movies."
+msgstr "OK drücken, um den Ordner auszuwählen. Leer lassen, um keine Filme freizugeben."
+
+msgid "Press OK to select the folder. Leave it empty to share no music."
+msgstr "OK drücken, um den Ordner auszuwählen. Leer lassen, um keine Musik freizugeben."
+
+msgid "Press OK to select the folder. Leave it empty to share no pictures."
+msgstr "OK drücken, um den Ordner auszuwählen. Leer lassen, um keine Bilder freizugeben."
+
+msgid "Rescan"
+msgstr "Neu einlesen"
+
+msgid "Search all files again"
+msgstr "Alle Dateien neu einlesen"
+
+msgid "Search all files again? The server is started again for it. With many files this takes some time."
+msgstr "Alle Dateien neu einlesen? Der Server wird dafür neu gestartet. Bei vielen Dateien dauert das einige Zeit."
+
+msgid "Select at least one folder."
+msgstr "Mindestens einen Ordner auswählen."
+
+msgid "Select the folder"
+msgstr "Ordner auswählen"
+
+msgid "Separate folders"
+msgstr "Getrennte Ordner"
+
+msgid "Server name"
+msgstr "Servername"
+
+msgid "Share movies, music and pictures in the network"
+msgstr "Filme, Musik und Bilder im Netzwerk freigeben"
+
+msgid "Shared folders"
+msgstr "Freigegebene Ordner"
+
+msgid "Source code"
+msgstr "Quellcode"
+
 msgid "Start"
 msgstr "Start"
 
-#: ../plugin.py:269
-msgid "Video Directory"
-msgstr "Video Verzeichnis"
+msgid "Start or stop the server"
+msgstr "Server starten oder stoppen"
 
-#: ../plugin.py:265
-msgid "debug"
-msgstr "Debuggen"
+msgid "Start the server when the box starts. The network settings of the image change the same option."
+msgstr "Den Server beim Start der Box starten. Die Netzwerkeinstellungen des Images ändern dieselbe Option."
 
-#: ../plugin.py:265
-msgid "error"
-msgstr "Fehler"
+msgid "Start with the box"
+msgstr "Mit der Box starten"
 
-#: ../plugin.py:265
-msgid "off"
-msgstr "Aus"
+msgid "Status"
+msgstr "Status"
 
-#: ../plugin.py:265
-msgid "warn"
-msgstr "Warnung"
+msgid "Status and information"
+msgstr "Status und Informationen"
+
+msgid "Stop"
+msgstr "Stopp"
+
+msgid "The name that is shown on the TV and on other devices."
+msgstr "Der Name, der am Fernseher und auf anderen Geräten angezeigt wird."
+
+msgid "The path of the database can only have letters, digits and - _ . +"
+msgstr "Der Pfad der Datenbank darf nur Buchstaben, Ziffern und - _ . + enthalten"
+
+msgid "The server does not start."
+msgstr "Der Server startet nicht."
+
+msgid "The server is running and searches for files."
+msgstr "Der Server läuft und sucht nach Dateien."
+
+msgid "The server is running."
+msgstr "Der Server läuft."
+
+msgid "The server is stopped."
+msgstr "Der Server ist gestoppt."
+
+msgid "The server needs a name."
+msgstr "Der Server braucht einen Namen."
+
+#, python-format
+msgid "This folder does not exist: %s"
+msgstr "Diesen Ordner gibt es nicht: %s"
+
+#, python-format
+msgid "This folder is write-protected: %s"
+msgstr "Dieser Ordner ist schreibgeschützt: %s"
+
+msgid "Translators"
+msgstr "Übersetzer"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "What other devices show first: the folders as they are on the box or the categories of MiniDLNA."
+msgstr "Was andere Geräte zuerst zeigen: die Ordner, wie sie auf der Box sind, oder die Kategorien von MiniDLNA."
+
+msgid "Where the server can be reached. A box with WLAN usually needs wlan0."
+msgstr "Wo der Server erreichbar ist. Eine Box mit WLAN braucht meist wlan0."
+
+msgid "Yes"
+msgstr "Ja"
+
+#, python-format
+msgid "and %d more"
+msgid_plural "and %d more"
+msgstr[0] "und %d weiterer"
+msgstr[1] "und %d weitere"
+
+msgid "free"
+msgstr "frei"
+
+msgid "not found"
+msgstr "nicht gefunden"

@@ -1,0 +1,17 @@
+<setupxml>
+	<setup key="DLNAServer" title="DLNA Server Settings">
+		<item level="0" text="Server name" description="The name that is shown on the TV and on other devices.">config.plugins.dlnaserver.name</item>
+		<item level="0" text="Shared folders" description="One folder for everything or separate ones for movies, music and pictures. More folders in minidlna.conf are kept.">config.plugins.dlnaserver.mode</item>
+		<item level="0" text="Folder" description="All movies, music and pictures in this folder are shared. Press OK to select it." conditional="config.plugins.dlnaserver.mode.value == 'one'">config.plugins.dlnaserver.folder</item>
+		<item level="0" text="Folder of the movies" description="Press OK to select the folder. Leave it empty to share no movies." conditional="config.plugins.dlnaserver.mode.value != 'one'">config.plugins.dlnaserver.video</item>
+		<item level="0" text="Folder of the music" description="Press OK to select the folder. Leave it empty to share no music." conditional="config.plugins.dlnaserver.mode.value != 'one'">config.plugins.dlnaserver.music</item>
+		<item level="0" text="Folder of the pictures" description="Press OK to select the folder. Leave it empty to share no pictures." conditional="config.plugins.dlnaserver.mode.value != 'one'">config.plugins.dlnaserver.picture</item>
+		<item level="0" text="First view" description="What other devices show first: the folders as they are on the box or the categories of MiniDLNA.">config.plugins.dlnaserver.root</item>
+		<item level="0" text="Start with the box" description="Start the server when the box starts. The network settings of the image change the same option.">config.plugins.dlnaserver.boot</item>
+		<item level="0" text="Find new files automatically" description="New and deleted files are noticed at once. This does not work with network drives, use Rescan for them.">config.plugins.dlnaserver.inotify</item>
+		<item level="0" text="Network interface" description="Where the server can be reached. A box with WLAN usually needs wlan0.">config.plugins.dlnaserver.interface</item>
+		<item level="0" text="Folder of the database" description="Place for the list of the files and the covers. The default is in the memory or flash of the box; with many files a hard disk is better. Press OK to select the folder.">config.plugins.dlnaserver.database</item>
+		<item level="0" text="Log level" description="How much MiniDLNA writes into its log file.">config.plugins.dlnaserver.loglevel</item>
+		<item level="0" text="Folder of the log file" description="Press OK to select the folder." conditional="config.plugins.dlnaserver.loglevel.value not in ('', 'off')">config.plugins.dlnaserver.logdir</item>
+	</setup>
+</setupxml>
